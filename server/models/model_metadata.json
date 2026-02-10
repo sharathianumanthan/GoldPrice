@@ -1,0 +1,47 @@
+{
+  "features": [
+    "crude_oil",
+    "inflation_rate",
+    "interest_rate",
+    "usd_index",
+    "sp500",
+    "cpi"
+  ],
+  "target": "gold_price",
+  "train_mae": 36.485752186448,
+  "test_mae": 98.54830259244227,
+  "train_rmse": 47.6769731683167,
+  "test_rmse": 121.41961339671424,
+  "train_r2": 0.9655354660580798,
+  "test_r2": 0.8602427275760183,
+  "model_type": "RandomForestRegressor",
+  "n_estimators": 200,
+  "feature_importance": [
+    {
+      "feature": "cpi",
+      "importance": 0.6075957972624185
+    },
+    {
+      "feature": "sp500",
+      "importance": 0.30830166025732203
+    },
+    {
+      "feature": "interest_rate",
+      "importance": 0.03122048718229386
+    },
+    {
+      "feature": "usd_index",
+      "importance": 0.019410364840238493
+    },
+    {
+      "feature": "inflation_rate",
+      "importance": 0.017798420744837277
+    },
+    {
+      "feature": "crude_oil",
+      "importance": 0.0156732697128898
+    }
+  ],
+  "training_samples": 48,
+  "test_samples": 12
+}

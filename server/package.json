@@ -1,0 +1,29 @@
+{
+  "name": "gold-price-predictor-server",
+  "version": "1.0.0",
+  "description": "Backend API for gold price prediction using ML",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "train": "node trainModel.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "gold",
+    "prediction",
+    "machine-learning",
+    "api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "csv-parser": "^3.0.0",
+    "ml-regression": "^6.1.3",
+    "ml-random-forest": "^2.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

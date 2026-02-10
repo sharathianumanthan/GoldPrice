@@ -1,0 +1,55 @@
+{
+  "feature_columns": [
+    "crude_oil_price",
+    "inflation_rate",
+    "interest_rate",
+    "usd_index",
+    "stock_market_index",
+    "cpi",
+    "treasury_yield",
+    "vix"
+  ],
+  "model_type": "RandomForestRegressor",
+  "train_mae": 25.024645855654825,
+  "test_mae": 80.02832018187854,
+  "train_rmse": 37.339842587376545,
+  "test_rmse": 106.11823929122515,
+  "train_r2": 0.9914945981511587,
+  "test_r2": 0.9501197937444378,
+  "feature_importance": [
+    {
+      "feature": "cpi",
+      "importance": 0.5872158083626204
+    },
+    {
+      "feature": "treasury_yield",
+      "importance": 0.2675873665140599
+    },
+    {
+      "feature": "inflation_rate",
+      "importance": 0.07801149794443474
+    },
+    {
+      "feature": "interest_rate",
+      "importance": 0.04362068766528129
+    },
+    {
+      "feature": "crude_oil_price",
+      "importance": 0.016103460861536835
+    },
+    {
+      "feature": "usd_index",
+      "importance": 0.0036948997459965703
+    },
+    {
+      "feature": "vix",
+      "importance": 0.0024244628744577758
+    },
+    {
+      "feature": "stock_market_index",
+      "importance": 0.0013418160316125097
+    }
+  ],
+  "training_samples": 48,
+  "test_samples": 12
+}

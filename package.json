@@ -1,0 +1,22 @@
+{
+  "name": "gold-price-predictor",
+  "version": "1.0.0",
+  "description": "Full-stack gold price prediction app using machine learning",
+  "scripts": {
+    "train": "python3 train_model.py",
+    "install-all": "cd server && npm install && cd ../client && npm install",
+    "server": "cd server && npm start",
+    "client": "cd client && npm start",
+    "setup": "./setup.sh"
+  },
+  "keywords": [
+    "gold",
+    "price",
+    "prediction",
+    "machine-learning",
+    "react",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT"
+}
